@@ -2,6 +2,8 @@
 1. interacting 
 > Management console
 > > Graphical interface 
-> > user-fridendly 
+> > u
+***
+ser-fridendly 
 > Command Line Interface (CLI)
 
