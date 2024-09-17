@@ -3,5 +3,5 @@
 > Management console
 > > Graphical interface 
 > > user-fridendly 
-> > > >  Command Line Interface (CLI)
+>  Command Line Interface (CLI)
 
