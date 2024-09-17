@@ -15,3 +15,11 @@
 *  Cloud-native deployment 
 *  hybrid - IT infrastructure lives both in the cloud and in on-premises data centers; migration; Cloud as a backup
 *  On-premises deployment: low latency; good security  
+
+3. Global  infrastructure 
+* Availability Zone (AZs): high availability, fault tolerance
+* Regions: region: two or more availability zones(interconnected with high bandwidth, low-latency networking) 
+* AWS Local zone: if an aws region isn't close enough to your end users who need extremely low latency   
+* AWS wavelength zone: ultra-low-latency user experience, embed AWS compute and storage with 5G network 
+
+ 
