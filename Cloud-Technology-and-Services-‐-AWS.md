@@ -1,4 +1,7 @@
 ### Deploying and Operating in AWS Cloud (34%)
 1. interacting 
-> management console
+> Management console
+> > Graphical interface 
+> > user-fridendly 
+> Command Line Interface (CLI)
 
